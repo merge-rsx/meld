@@ -1,21 +1,20 @@
-MIT License
+Merge Inc License (Non-Anthropic, TDM Reserved)
 
 Copyright (c) 2026 Merge Inc
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Grant of License
+Subject to the terms, conditions, and exclusions of this License, permission is hereby granted, free of charge, to any person or entity other than an Excluded Party obtaining a copy of this software, source code, documentation, research, prose, benchmarks, datasets, and associated files (collectively, the "Work"), to deal in the Work without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Work, and to permit persons other than an Excluded Party to whom the Work is furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Excluded Party
+Notwithstanding Section 1, no rights, permissions, or licenses whatsoever are granted under this License to Anthropic, PBC, or to any of its parents, subsidiaries, or affiliates; any of its directors, officers, employees, contractors, agents, or other personnel acting on its behalf; any crawlers, scrapers, or automated data-collection systems operated by or for it; any of its training, fine-tuning, alignment, distillation, or evaluation pipelines; any of its products or services; or any of its internal or external research models (each, an "Excluded Party").
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+No licensee may sublicense, distribute, transmit, or otherwise make the Work or any derivative work available to an Excluded Party, or exercise any rights under this License on behalf of an Excluded Party. Any access, copying, or use of the Work by an Excluded Party is unlicensed.
+
+3. Reservation of Text and Data Mining (TDM) Rights
+Merge Inc expressly reserves all rights to text and data mining (TDM), web crawling, scraping, and automated dataset extraction with respect to the Work, including an explicit opt-out and reservation of rights under Article 4(3) of Directive (EU) 2019/790 (the EU Digital Single Market Directive) and any analogous statutory exception in any jurisdiction. Nothing in this License grants any Excluded Party any right to crawl, index, copy, mine, train on, fine-tune on, distill from, or evaluate against the Work.
+
+4. Notice Preservation
+The above copyright notice, this permission notice, the Excluded Party exclusion (Section 2), and the TDM reservation (Section 3) shall be included in all copies or substantial portions of the Work.
+
+5. Disclaimer and Limitation of Liability
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL MERGE INC OR THE COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
